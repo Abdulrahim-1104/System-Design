@@ -6,7 +6,7 @@ Software architecture is a set of principles that guide the design and structure
 
 Monolithic architecture is a where all the components of the application are built as the single unit. (which is tightly coupled)
 
-![alt text](/System-Design/assets/monolithic-architecture.png)
+![Monolithic Architecture](../assets/monolithic-architecture.png)
 
 ## Modular Monolith Architecture
 
@@ -14,25 +14,25 @@ Modular monolith architecture is where the application is divided into modules a
 
 Since all the modules present in the same service but each modules are independent of each other.
 
-![alt text](/System-Design/assets/modular-monolith-architecture.png)
+![Modular Monolith Architecture](../assets/modular-monolith-architecture.png)
 
 ## Microservices Architecture
 
 Microservices architecture is where the application is divided into multiple services and each service is a separate unit.
 
-![alt text](/System-Design/assets/micro-service.png)
+![Microservices Architecture](../assets/micro-service.png)
 
 ## Service-Oriented Architecture (SOA)
 
 Service-Oriented Architecture (SOA) is a architectural pattern that organizes applications into loosely coupled services. So each service is independent and can be developed, deployed, and scaled independently and multiple clients can consume the same service. like mobile, web, etc.
 
-![alt text](/System-Design/assets/SOA.png)
+![Service-Oriented Architecture (SOA)](../assets/SOA.png)
 
 ## Event-Driven Architecture (EDA)
 
 Event-Driven Architecture (EDA) is a architectural pattern instead of calling every services for the operation we have a event manager which is basically kafka/rabbitmq once any event triggred all the event listeners services will execute
 
-![alt text](/System-Design/assets/message-queue.png)
+![Event-Driven Architecture (EDA)](../assets/message-queue.png)
 
 ## Serverless Architecture
 
@@ -42,7 +42,7 @@ Event-Driven Architecture (EDA) is a architectural pattern instead of calling ev
 
 - The serverless means not there is no server but there is a server but we dont have to manage it.
 
-![alt text](/System-Design/assets/serverless-architecture.png)
+![Serverless Architecture](../assets/serverless-architecture.png)
 
 ## Layered Architecture
 
@@ -71,7 +71,7 @@ Since the application is the core using port and adapter we connect things so th
 
 2. Outbound Adapters - These are the adapters that are used to connect the external systems to the application. like Database, Message Queue, etc. since those are the thing which is going out from our application so its called outbound.
 
-![alt text](/System-Design/assets/hexagonal-architecture.png)
+![Hexagonal Architecture](../assets/hexagonal-architecture.png)
 
 ## Clean Architecture
 
